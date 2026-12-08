@@ -2,26 +2,26 @@
   "ngoc-thinh": {
     "name": "Ngọc Thịnh Jewelry",
     "sourceUrl": "https://ngocthinh-jewelry.vn/pages/bang-gia-vang",
-    "fetchedAt": "2026-12-08T00:00:10+00:00",
+    "fetchedAt": "2026-12-08T10:50:15+00:00",
     "unit": "chi",
     "types": {
       "9999-nhan-tron": {
         "label": "Vàng 9999 (nhẫn tròn)",
-        "buy": 12000000,
-        "sell": 12140000
+        "buy": 12020000,
+        "sell": 12160000
       }
     }
   },
   "huy-thanh": {
     "name": "Huy Thanh Jewelry",
     "sourceUrl": "https://huythanhjewelry.vn/gia-vang-hom-nay",
-    "fetchedAt": "2026-12-07T10:30:00+00:00",
+    "fetchedAt": "2026-12-08T10:50:15+00:00",
     "unit": "chi",
     "types": {
       "24k-huy-thanh": {
         "label": "Vàng Huy Thanh 24k",
-        "buy": 13300000,
-        "sell": 13700000
+        "buy": 13250000,
+        "sell": 13600000
       }
     }
   }
