@@ -6,39 +6,39 @@
   "sourceName": "giaxanghomnay.com (dữ liệu PVOIL)",
   "sourceUrl": "https://giaxanghomnay.com/",
   "officialUrl": "https://www.pvoil.com.vn/tin-gia-xang-dau",
-  "effectiveDate": "2026-12-10",
-  "detectedAt": "2026-12-10T07:50:03Z",
+  "effectiveDate": "2026-12-17",
+  "detectedAt": "2026-12-17T08:00:04Z",
   "items": [
     {
       "id": "e10-ron95-iii",
       "label": "Xăng E10 RON 95-III",
-      "price": 18730,
-      "prevPrice": 18580,
-      "change": 150,
+      "price": 18040,
+      "prevPrice": 18730,
+      "change": -690,
       "source": "petrolimex-v1"
     },
     {
       "id": "e5-ron92-ii",
       "label": "Xăng E5 RON 92-II",
-      "price": 17920,
-      "prevPrice": 17840,
-      "change": 80,
+      "price": 17340,
+      "prevPrice": 17920,
+      "change": -580,
       "source": "petrolimex-v1"
     },
     {
       "id": "do-005s-ii",
       "label": "Dầu DO 0,05S-II",
-      "price": 23800,
-      "prevPrice": 24780,
-      "change": -980,
+      "price": 22180,
+      "prevPrice": 23800,
+      "change": -1620,
       "source": "petrolimex-v1"
     },
     {
       "id": "ko",
       "label": "Dầu hỏa (KO)",
-      "price": 23440,
-      "prevPrice": 24300,
-      "change": -860,
+      "price": 21690,
+      "prevPrice": 23440,
+      "change": -1750,
       "source": "petrolimex-v1"
     }
   ]
