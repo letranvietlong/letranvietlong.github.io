@@ -1100,6 +1100,22 @@
         "do-005s-ii": "petrolimex-v1",
         "ko": "petrolimex-v1"
       }
+    },
+    {
+      "date": "2026-12-24",
+      "detectedAt": "2026-12-24T08:00:04Z",
+      "prices": {
+        "e10-ron95-iii": 18630,
+        "e5-ron92-ii": 17900,
+        "do-005s-ii": 22350,
+        "ko": 22020
+      },
+      "sources": {
+        "e10-ron95-iii": "petrolimex-v1",
+        "e5-ron92-ii": "petrolimex-v1",
+        "do-005s-ii": "petrolimex-v1",
+        "ko": "petrolimex-v1"
+      }
     }
   ]
 }
